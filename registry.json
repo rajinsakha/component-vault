@@ -1,0 +1,18 @@
+{
+  "search-box": {
+    "name": "SearchBox",
+    "category": "ui",
+    "path": "registry/ui/search-box.tsx",
+    "description": "Search input with icon and clear button",
+    "dependencies": ["lucide-react", "shadcn/ui"],
+    "requires": ["lib/utils.ts"]
+  },
+  "custom-dropdown": {
+    "name": "CustomDropdown",
+    "category": "ui",
+    "path": "registry/ui/custom-dropdown.tsx",
+    "description": "A generic, reusable dropdown component with customizable options",
+    "dependencies": ["lucide-react", "shadcn/ui"],
+    "requires": ["lib/utils.ts"]
+  }
+}
